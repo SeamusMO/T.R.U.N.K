@@ -23,8 +23,6 @@ T.R.U.N.K. inverts that: **drift by default, thrust only when there is something
 
 ## Repository layout
 
-The paths below are the ones the code expects (see `default_weights_path()` in `policy.py` and the export step in `train_and_export.py`). Adjust if your checkout differs.
-
 ```
 .
 ├── LakeMichCleaner/                 # Training + desktop simulation
